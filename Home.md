@@ -1,5 +1,5 @@
 # Propuesta de proyecto Furnace Knight Dungeon (JAVA)
-*> ## 1 INTRODUCCIÓN
+> ## 1 INTRODUCCIÓN
 > > # 1.1 Objetivo
 > > > El objetivo del trabajo es desarrollar un videojuego en red de plataformas roguelike en 2D para PC, inspirado en el estilo
 y mecánicas de juegos como Noita, Dead Cells, entre otros que son juegos de combate en 2d con desplazamiento
