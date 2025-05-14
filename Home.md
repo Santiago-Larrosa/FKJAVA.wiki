@@ -1,7 +1,7 @@
 # Propuesta de proyecto Furnace Knight Dungeon (JAVA)
-> ## 1 INTRODUCCIÓN
-> > # 1.1 Objetivo
-> > > El objetivo del trabajo es desarrollar un videojuego en red de plataformas roguelike en 2D para PC, inspirado en el estilo
+## 1 INTRODUCCIÓN
+# 1.1 Objetivo
+El objetivo del trabajo es desarrollar un videojuego en red de plataformas roguelike en 2D para PC, inspirado en el estilo
 y mecánicas de juegos como Noita, Dead Cells, entre otros que son juegos de combate en 2d con desplazamiento
 lateral con niveles que se dividen en mazmorras generadas proceduralmente o con plantillas definidas previamente.
 Este videojuego será programado en Java, utilizando la versión 8, e integrará el framework LibGdx en su versión
@@ -13,8 +13,8 @@ Se desea lograr que, al finalizar el proyecto, se cumplan todos los objetivos pr
 red funcional y atractivo. Este proyecto me permitirá aplicar de manera práctica los conocimientos de programación
 vistos en la materia, desarrollo en red y diseño de juegos, fomentando tanto la creatividad como las habilidades
 técnicas.
-> > # 1.2 Alcance
-> > > El alcance del proyecto "Furnace Knight Dungeons" involucra la creación del juego utilizando las tecnologías mencionadas, incluyendo tanto la versión de un jugador como la versión multijugador (en red). En términos de contenido y funcionalidades, el alcance se define de la siguiente manera:
+# 1.2 Alcance
+El alcance del proyecto "Furnace Knight Dungeons" involucra la creación del juego utilizando las tecnologías mencionadas, incluyendo tanto la versión de un jugador como la versión multijugador (en red). En términos de contenido y funcionalidades, el alcance se define de la siguiente manera:
 # Alcance Deseable:
 El alcance ideal del proyecto es poder crear 3 instancias distintas de la aventura por decirlo de algún modo, a lo que me refiero es que las mazmorras o niveles junto con sus enemigos y jefes finales cambiarán de apariencia y dificultad en cuanto más se avance, dividiéndose idealmente en tres zonas claras.   
 En el juego existirán tres tipos de “personajes” con los que se podrá interactuar dividiéndose en:
