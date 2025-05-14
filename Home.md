@@ -49,3 +49,37 @@ Animaciones: Aprender a crear y gestionar animaciones de personajes y elementos 
 ## Gestión del Proyecto
 *Control de versiones*: Aprender a usar sistemas de control de versiones como Git para gestionar el código fuente del proyecto.
 
+# 3 Descripción de la propuesta
+## Concepto y Trama del Juego
+El juego se llama "Furnace Knight Dungeon". El juego tratará de un horno que fue poseído por el espíritu de un volcán apagado que fue tomado por un grupo de bestias que ahora lo habitan, es por eso que ahora el se enfrentará a estos seres para llegar a la base del volcán y activarlo con la gema que lleva colgado del cuello.
+## Vista y Aspecto Gráfico
+"Furnace Knight Dungeon" se trata de un juego 2d con desplazamiento lateral con un estilo en un punto similar hollow knight.
+Controles del Juego
+* Movimiento: Las teclas de flechas (← y →) o las teclas A y D para mover al personaje en las dos direcciones del eje x, el espacio servirá para saltar.
+* Interacción: las interacciones con la interfaz de usuario fuera del juego serán utilizadas con el mouse.
+* Ataque: La tecla X será utilizada para atacar con la espada y la Z para usar el rayo.
+* Menú de Pausa: La tecla Esc abre el menú de pausa, permitiendo acceder a opciones de configuración, o abandonar la mazmorra, etc.
+
+## Mecánicas de Juego
+* Ataques con espada: Los ataques con espada serán dos, los que se hacen en tierra que te permite atacar al enemigo que está enfrente, pero si ataca estando en el aire calculara una línea hacia abajo de 45° y empezará a girar sobre sí mismo para golpear a los enemigos.
+* Ataque con rayo: este rayo saldrá del personaje  con la letra Z y tendrá un cooldown que se marque con cargador en la esquina superior derecha.
+* Exploración: Durante el gameplay se irá avanzando en mazmorras aleatorias con sus respectivos enemigos y no se podrá avanzar hasta haber matado a todos.
+* Multijugador: Los jugadores pueden compartir la partida, y aparecer en la pantalla del otro jugador y para poder diferenciarse van a tener diferencias y dependiendo del tiempo que tenga le voy a cambiar el color o solo lo voy a oscurecer. En cuanto al juego, si en el jurgo uno muere el otro muere también.  
+## Objetivos
+* El objetivo final es vencer al último jefe en una sola partida y para lograrlo se tendrá que ir mejorando el personaje, para eso debe matar muchos enemigos volviendo a jugar una y otra vez. Esto último se hará a través del tótem.
+## Diseño de Niveles y Mapas
+* El juego se divide en mazmorras o niveles que a la vez estos se les aumentan su dificultad en cuanto más avanza y eso se verá reflejado en el diseño de los fondos que denotan la profundidad del escenario, lo que muestra qué tan cerca está de la base del volcán. 
+## Personajes y elementos del juego:
+### Personajes
+* Personajes Jugables: Los jugadores solo serán el protagonista del juego y no podrán elegir a otro.
+### Personajes no jugables (PNJs)
+* Enemmigos Basicos.
+* Jefe Final.
+# 4 Multijugador
+## Descripción General
+La funcionalidad multijugador en "Furnace Knight Dungeon" permitirá a los jugadores conectarse y jugar juntos en tiempo real a través de una red. Este modo fomenta la colaboración y el trabajo en equipo, pero si no colaboran perderán ambos sin importar que el otro tenga la vida al completo.
+## Modos de Juego:
+* Single player: es más difícil jugar solo, pero solo debe preocuparse de su vida.
+* Multi player: es más fácil pero se deben cuidar entre sí.
+# 5 Aportes
+Aunque “Furnace Knight Dungeon” es bastante similar a muchos ya existentes aporta una nueva historia y objetivo que no se vio en otros juegos y además tengo la habilidad de disparar el rayo. Por otro lado esta mi personaje original junto a los enemigos originales de mi juego. 
