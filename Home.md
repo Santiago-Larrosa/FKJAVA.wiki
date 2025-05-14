@@ -13,3 +13,22 @@ Se desea lograr que, al finalizar el proyecto, se cumplan todos los objetivos pr
 red funcional y atractivo. Este proyecto me permitirá aplicar de manera práctica los conocimientos de programación
 vistos en la materia, desarrollo en red y diseño de juegos, fomentando tanto la creatividad como las habilidades
 técnicas.
+> > # 1.2 Alcance
+> > > El alcance del proyecto "Furnace Knight Dungeons" involucra la creación del juego utilizando las tecnologías mencionadas, incluyendo tanto la versión de un jugador como la versión multijugador (en red). En términos de contenido y funcionalidades, el alcance se define de la siguiente manera:
+# Alcance Deseable:
+El alcance ideal del proyecto es poder crear 3 instancias distintas de la aventura por decirlo de algún modo, a lo que me refiero es que las mazmorras o niveles junto con sus enemigos y jefes finales cambiarán de apariencia y dificultad en cuanto más se avance, dividiéndose idealmente en tres zonas claras.   
+En el juego existirán tres tipos de “personajes” con los que se podrá interactuar dividiéndose en:
+Enemigos Básicos: estos son aquellos que se encuentran en las mazmorras normales y que tendrás que enfrentar para avanzar en la aventura y obtener Xp, que a la vez se dividen en tres:
+
+1-1) *Enemigos voladores*: son enemigos de mayor tamaño y los que más daño generan, pero serán algo más lentos para nivelar sus otros atributos.
+
+1-2) *Enemigos terrestres medianos*: son enemigos con un tamaño similar al jugador que se mueven en tierra que tienen menos vida y daño que sus contrapartes voladoras, pero que son más rápidos y agresivos. 
+
+1-3) *Enemigos terrestres pequeños*: son enemigos muy débiles cuya única fortaleza es su tamaño reducido que les permite pasar desapercibidos ante el jugador.
+
+Jefe o Boss: estos aparecerán en una mazmorra diferente sin enemigos ordinarios donde al derrotarlos tendrás una gran recompensa en Xp y que te permitirán avanzar al siguiente nivel de la mazmorra. Estos tendrán un set de movimientos personalizado.
+
+“Totem”: este será el dispositivo/lugar que te permitirá aumentar tus atributos, ya sea fuerza, velocidad, vida, etc. a cambio de los puntos de nivel obtenidos por avanzar de nivel con los puntos de Xp
+El jugador contará con su espada que será la única arma física que podrá tener el jugador y que aumentará el daño en cuanto el jugador aumenta su daño. Por otro lado tendra un ataque a distancia que sera un rayo de fuego que salgo del jugador que se recargue cada tanto y que esa carga se vea representada en una gema que cambia de color al costado de la pantalla.
+# Alcance Mínimo:
+El alcance mínimo se diferencian únicamente en la cantidad de niveles que se podrán crear, donde lo mínimo será uno solo que cuente con tres enemigos distintos y un jefe final.  El alcance final del proyecto se verá limitado por lo que me tome el crear todas las animaciones ya que es probable que muchos enemigos reutilicen código entres si.
