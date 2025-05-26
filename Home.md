@@ -6,9 +6,16 @@ y mecánicas de juegos como Noita, Dead Cells, entre otros que son juegos de com
 lateral con niveles que se dividen en mazmorras generadas proceduralmente o con plantillas definidas previamente.
 Este videojuego será programado en Java, utilizando la versión 17.0.14, e integrará el framework LibGdx en su versión
 
-![wiki1](https://github.com/user-attachments/assets/45a59a32-d93d-4c7e-a83d-68a68c979f08)
->**Figura 1**. Imagen del juego Dead Cells\n
-                                           [**Resumen del juego Dead Cells**](https://www.youtube.com/watch?v=szxa_0hNjnI&ab_channel=MAFIUS)\n
+<div align="center">
+
+  <img src="https://github.com/user-attachments/assets/45a59a32-d93d-4c7e-a83d-68a68c979f08" alt="wiki1" width="400" />
+
+  <p><strong>Figura 1</strong>. Imagen del juego Dead Cells</p>
+
+  <p><a href="https://www.youtube.com/watch?v=szxa_0hNjnI&ab_channel=MAFIUS"><strong>Resumen del juego Dead Cells</strong></a></p>
+
+</div>
+
 1.13.1.2.
 El propósito del proyecto es adquirir habilidades de investigación y aprendizaje autónomo, aplicando los conocimientos
 adquiridos en la materia para desarrollar un videojuego completo. A través de este proyecto, se espera poder explorar y
