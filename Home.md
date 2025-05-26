@@ -64,6 +64,13 @@ Animaciones: Aprender a crear y gestionar animaciones de personajes y elementos 
 # 3 Descripción de la propuesta
 ## Concepto y Trama del Juego
 El juego se llama "Furnace Knight Dungeon". El juego tratará de un horno que fue poseído por el espíritu de un volcán apagado que fue tomado por un grupo de bestias que ahora lo habitan, es por eso que ahora el se enfrentará a estos seres para llegar a la base del volcán y activarlo con la gema que lleva colgado del cuello.
+<div align="center">
+
+  <img src="https://github.com/user-attachments/assets/8803bcfe-8880-44be-a3dd-c295d5549a24" alt="wiki1" width="400" />
+
+  <p><strong>Figura 2</strong>. Portada de ejemplo de un juego viejo que hice el año pasado (no va a ser la final)</p>
+
+</div>
 ## Vista y Aspecto Gráfico
 "Furnace Knight Dungeon" se trata de un juego 2d con desplazamiento lateral con un estilo en un punto similar hollow knight.
 Controles del Juego
