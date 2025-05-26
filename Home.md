@@ -81,9 +81,32 @@ Controles del Juego
 
 ## Mecánicas de Juego
 * Ataques con espada: Los ataques con espada serán dos, los que se hacen en tierra que te permite atacar al enemigo que está enfrente, pero si ataca estando en el aire calculara una línea hacia abajo de 45° y empezará a girar sobre sí mismo para golpear a los enemigos.
+<div align="center">
+
+  <img src="https://github.com/user-attachments/assets/8315ba95-ebc5-46b7-bce6-81faf0fbacb1" alt="wiki1" width="400" />
+
+  <p><strong>Figura 3</strong>. Boceto de demostración sobre combate.</p>
+
+</div>
+
 * Ataque con rayo: este rayo saldrá del personaje  con la letra Z y tendrá un cooldown que se marque con cargador en la esquina superior derecha.
+<div align="center">
+
+  <img src="https://github.com/user-attachments/assets/a3ef9238-70d2-4db4-a512-f7bedd8d40ea" alt="wiki1" width="400" />
+
+  <p><strong>Figura 4</strong>. Boceto de demostración sobre el accionar del rayo.</p>
+
+</div>
+
 * Exploración: Durante el gameplay se irá avanzando en mazmorras aleatorias con sus respectivos enemigos y no se podrá avanzar hasta haber matado a todos.
 * Multijugador: Los jugadores pueden compartir la partida, y aparecer en la pantalla del otro jugador y para poder diferenciarse van a tener diferencias y dependiendo del tiempo que tenga le voy a cambiar el color o solo lo voy a oscurecer. En cuanto al juego, si en el jurgo uno muere el otro muere también.  
+<div align="center">
+
+  <img src="https://github.com/user-attachments/assets/635b3bc8-1b31-425e-949f-8b24113aaffd" alt="wiki1" width="400" />
+
+  <p><strong>Figura 5</strong>.  Boceto de demostración sobre el funcionamiento del segundo jugador.</p>
+
+</div>
 ## Objetivos
 * El objetivo final es vencer al último jefe en una sola partida y para lograrlo se tendrá que ir mejorando el personaje, para eso debe matar muchos enemigos volviendo a jugar una y otra vez. Esto último se hará a través del tótem.
 ## Diseño de Niveles y Mapas
