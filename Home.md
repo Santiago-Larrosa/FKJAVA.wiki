@@ -155,3 +155,9 @@ La funcionalidad multijugador en "Furnace Knight Dungeon" permitirá a los jugad
 * Multi player: es más fácil pero se deben cuidar entre sí.
 # 5 Aportes
 Aunque “Furnace Knight Dungeon” es bastante similar a muchos ya existentes aporta una nueva historia y objetivo que no se vio en otros juegos y además tengo la habilidad de disparar el rayo. Por otro lado esta mi personaje original junto a los enemigos originales de mi juego. 
+
+<div align="center">
+
+  <p><a href="https://x.com/2_larrosa"><strong>Consulte esta cuenta para seguir los avances en tiempo real</strong></a></p>
+
+</div>
