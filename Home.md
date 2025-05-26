@@ -71,6 +71,7 @@ El juego se llama "Furnace Knight Dungeon". El juego tratará de un horno que fu
   <p><strong>Figura 2</strong>. Portada de ejemplo de un juego viejo que hice el año pasado (no va a ser la final)</p>
 
 </div>
+
 ## Vista y Aspecto Gráfico
 "Furnace Knight Dungeon" se trata de un juego 2d con desplazamiento lateral con un estilo en un punto similar hollow knight.
 Controles del Juego
