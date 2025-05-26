@@ -5,6 +5,10 @@ El objetivo del trabajo es desarrollar un videojuego en red de plataformas rogue
 y mecánicas de juegos como Noita, Dead Cells, entre otros que son juegos de combate en 2d con desplazamiento
 lateral con niveles que se dividen en mazmorras generadas proceduralmente o con plantillas definidas previamente.
 Este videojuego será programado en Java, utilizando la versión 17.0.14, e integrará el framework LibGdx en su versión
+
+![wiki1](https://github.com/user-attachments/assets/45a59a32-d93d-4c7e-a83d-68a68c979f08)
+                                    **Figura 1**. Imagen del juego Dead Cells
+                                           [**Resumen del juego Dead Cells**](https://www.youtube.com/watch?v=szxa_0hNjnI&ab_channel=MAFIUS)
 1.13.1.2.
 El propósito del proyecto es adquirir habilidades de investigación y aprendizaje autónomo, aplicando los conocimientos
 adquiridos en la materia para desarrollar un videojuego completo. A través de este proyecto, se espera poder explorar y
@@ -13,6 +17,7 @@ Se desea lograr que, al finalizar el proyecto, se cumplan todos los objetivos pr
 red funcional y atractivo. Este proyecto me permitirá aplicar de manera práctica los conocimientos de programación
 vistos en la materia, desarrollo en red y diseño de juegos, fomentando tanto la creatividad como las habilidades
 técnicas.
+
 ## 1.2 Alcance
 El alcance del proyecto "Furnace Knight Dungeons" involucra la creación del juego utilizando las tecnologías mencionadas, incluyendo tanto la versión de un jugador como la versión multijugador (en red). En términos de contenido y funcionalidades, el alcance se define de la siguiente manera:
 ### Alcance Deseable:
