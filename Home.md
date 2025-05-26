@@ -107,6 +107,7 @@ Controles del Juego
   <p><strong>Figura 5</strong>.  Boceto de demostración sobre el funcionamiento del segundo jugador.</p>
 
 </div>
+
 ## Objetivos
 * El objetivo final es vencer al último jefe en una sola partida y para lograrlo se tendrá que ir mejorando el personaje, para eso debe matar muchos enemigos volviendo a jugar una y otra vez. Esto último se hará a través del tótem.
 ## Diseño de Niveles y Mapas
