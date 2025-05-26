@@ -115,9 +115,37 @@ Controles del Juego
 ## Personajes y elementos del juego:
 ### Personajes
 * Personajes Jugables: Los jugadores solo serán el protagonista del juego y no podrán elegir a otro.
+
+<div align="center">
+
+  <img src="https://github.com/user-attachments/assets/2b49db82-5014-4b2e-a04a-4db24c114e7c" alt="wiki1" width="400" />
+
+  <p><strong>Figura 6</strong>.  Personaje protagonista.</p>
+
+</div>
+
 ### Personajes no jugables (PNJs)
 * Enemmigos Basicos.
-* Jefe Final.
+
+<div align="center">
+
+  <img src="https://github.com/user-attachments/assets/5b70caa8-8412-4efc-9a00-c6abd92db68f" alt="wiki1" width="400" />
+
+  <p><strong>Figura 7</strong>.  Ejemplo de trío de enemigos.</p>
+
+</div>
+
+* Jefe Fi
+
+<div align="center">
+
+  <img src="https://github.com/user-attachments/assets/9fc16854-1916-4df5-82f2-16b2ada35546" alt="wiki1" width="400" />
+
+  <p><strong>Figura 8</strong>.  Ejemplo genérico de un boss.</p>
+
+</div>
+
+
 # 4 Multijugador
 ## Descripción General
 La funcionalidad multijugador en "Furnace Knight Dungeon" permitirá a los jugadores conectarse y jugar juntos en tiempo real a través de una red. Este modo fomenta la colaboración y el trabajo en equipo, pero si no colaboran perderán ambos sin importar que el otro tenga la vida al completo.
