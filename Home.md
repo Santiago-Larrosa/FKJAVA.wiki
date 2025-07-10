@@ -158,6 +158,6 @@ Aunque “Furnace Knight Dungeon” es bastante similar a muchos ya existentes a
 
 <div align="center">
 
-  <p><a href="https://x.com/2_larrosa"><strong>Consulte esta cuenta para seguir los avances en tiempo real</strong></a></p>
+
 
 </div>
