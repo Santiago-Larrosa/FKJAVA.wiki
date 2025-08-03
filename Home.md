@@ -156,6 +156,28 @@ La funcionalidad multijugador en "Furnace Knight Dungeon" permitirá a los jugad
 # 5 Aportes
 Aunque “Furnace Knight Dungeon” es bastante similar a muchos ya existentes aporta una nueva historia y objetivo que no se vio en otros juegos y además tengo la habilidad de disparar el rayo. Por otro lado esta mi personaje original junto a los enemigos originales de mi juego. 
 
+# 6 Decisiones de Diseño
+
+- La vida de los enemigos y del jugador **no se muestra** intencionalmente. Esto permite que el jugador **perciba de forma natural el aumento de dificultad**, notando que los enemigos se vuelven más difíciles de derrotar.
+- Está activado un **debug temporal** que muestra la `collisionBox` y la `damageBox` para facilitar el desarrollo y pruebas.
+
+
+# 7 Mecánicas Implementadas
+
+## Ataques del Jugador
+
+**En Tierra:**
+- Presionar `X` para realizar un ataque cuerpo a cuerpo con espada.
+- Presionar `Z` para lanzar un ataque a distancia con fuego.
+
+**En el Aire:**
+- Presionar `X` para realizar un ataque giratorio con la espada.
+
+## Ataques del Enemigo
+
+- Los enemigos atacan **únicamente cuando están en el suelo**.
+- Respetan un tiempo de reutilización (**cooldown**) y atacan **solo si están cerca del jugador**.
+
 <div align="center">
 
 
